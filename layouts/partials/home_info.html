@@ -1,0 +1,8 @@
+{{- /* Custom home hero that reads site.Params.homeInfoParams */ -}}
+{{- $p := site.Params.homeInfoParams -}}
+{{- if $p -}}
+<section class="home-info custom">
+  {{- with $p.Title }}<h1>{{ . | markdownify }}</h1>{{ end -}}
+  {{- with $p.Content }}<p>{{ . | markdownify }}</p>{{ end -}}
+</section>
+{{- end -}}

@@ -1,0 +1,33 @@
+/* Custom tweaks layered on top of PaperMod */
+
+:root {
+  /* Accent used for links, buttons, and highlights */
+  --accent: #5b9cff;
+}
+
+/* Links */
+a {
+  text-underline-offset: 3px;
+}
+a:hover {
+  color: var(--accent);
+}
+
+/* Home hero */
+.home-info.custom {
+  margin: 2rem 0 2.5rem;
+}
+.home-info.custom h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+.home-info.custom p {
+  margin: 0.5rem 0 1rem;
+}
+/* (CTA and social styles removed per request) */
+
+/* Code blocks */
+pre code {
+  font-size: 0.9rem;
+}

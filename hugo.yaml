@@ -1,0 +1,84 @@
+baseURL: "/"
+languageCode: en-us
+title: Dylan Li — Blog
+theme: ["PaperMod"]
+pagination:
+  pagerSize: 10
+enableRobotsTXT: true
+
+minify:
+  disableXML: true
+  minifyOutput: true
+
+taxonomies:
+  category: categories
+  tag: tags
+  series: series
+
+outputs:
+  home: ["HTML", "RSS", "JSON"]
+
+markup:
+  highlight:
+    noClasses: false
+    style: dracula
+    lineNos: true
+
+params:
+  env: development
+  description: Personal blog on software, engineering, and learning.
+  keywords: [Blog, Tech, Programming, Engineering]
+  author: "Dylan Li"
+  defaultTheme: auto
+  disableThemeToggle: false
+  showReadingTime: true
+  showShareButtons: true
+  showPostNavLinks: true
+  showBreadCrumbs: true
+  showCodeCopyButtons: true
+  showRssButtonInSectionTermList: true
+  useHugoToc: true
+  # Homepage hero
+  homeInfoParams:
+    Title: "Hi, I'm Dylan."
+    Content: |
+      Welcome to my corner of the internet. I write about software engineering, system design, and things I learn along the way.
+  # Header label
+  label:
+    text: "Dylan"
+    icon: /favicon.ico
+    iconHeight: 18
+  # Social links in footer and home
+  socialIcons:
+    - name: github
+      url: "https://github.com/dylanli"
+    - name: linkedin
+      url: "https://www.linkedin.com/in/dylanli"
+    - name: email
+      url: "mailto:you@example.com"
+  # Image handling
+  cover:
+    responsiveImages: true
+    linkFullImages: true
+    hiddenInList: false
+    hiddenInSingle: false
+    relative: true
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 40
