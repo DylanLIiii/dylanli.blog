@@ -29,5 +29,34 @@ a:hover {
 
 /* Code blocks */
 pre code {
-  font-size: 0.9rem;
+    font-size: 0.9rem;
+}
+
+/* Share buttons customization */
+.share-buttons {
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    background: var(--entry);
+    border: 1px solid var(--border);
+}
+
+.share-buttons li a {
+    transition: all 0.2s ease;
+    border-radius: 6px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.share-buttons li a:hover {
+    background: var(--accent);
+    transform: scale(1.1);
+    color: var(--background);
+}
+
+.share-buttons li a svg {
+    width: 24px;
+    height: 24px;
 }
